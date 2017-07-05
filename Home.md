@@ -53,4 +53,15 @@ protected void onPause() {
 }
 ```
 
+展示特效，调用：
+```java
+//effect为特效的json文件路径
+mEffectView.setEffect(effect);
+```
+
+
 ## 其他
+
+1. AiyaEffectsSDK Lite版使用了ijkplayer中的ffmpeg库，如果目标项目中存在ffmpeg库，可将AiyaEffectsSDKLite库中的ffmpeg及fdk-aac库删除，并删除AiyaCameraJni文件中加载这两个库的代码。
+2. AnimEffectTextureView还提供了`setAnimListener`方法来设置监听器，用来监听特效播放完成。用户也可以利用此监听器实现判断特效播放是否有卡顿的功能。
+
