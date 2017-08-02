@@ -1,11 +1,14 @@
 # AiyaEffectsSDK Lite 版集成说明
-
+ [ ![Download](https://api.bintray.com/packages/doggycoder/maven/AiyaEffectsSDK-Lite/images/download.svg) ](https://bintray.com/doggycoder/maven/AiyaEffectsSDK-Lite/_latestVersion)
 ## 功能说明
 AiyaEffectsSDK Lite版仅仅提供特效动画渲染的功能，相比完整版，没有美颜、3D渲染、脸萌等功能。但是相对完整版来说，Lite版本库大小会小很多，而且兼容性比完整版更广。
 
 ## 集成步骤
 1. 导入Module
-AiyaEffectsSDK Lite版暂不支持在线导入，需下载源码手动导入。
+AiyaEffectsSDK Lite版现在已加入Jcenter。
+```gradle
+compile 'com.aiyaapp.aiya:AiyaEffectsSDK-Lite:v3.3.0'
+```
 
 2. 初始化
 同完整版一样，精简版也需要进入官网根据applicationId申请appKey，然后在使用时，传入appKey以完成初始化。
